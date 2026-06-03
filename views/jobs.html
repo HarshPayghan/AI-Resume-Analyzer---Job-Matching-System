@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Architectures</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="/">AI Resume Analyzer</a>
+        <div class="navbar-nav">
+          <a class="nav-link" href="/">Home</a
+          ><a class="nav-link" href="/upload">Upload</a
+          ><a class="nav-link active" href="/jobs">Jobs</a
+          ><a class="nav-link" href="/history">History</a>
+        </div>
+      </div>
+    </nav>
+    <div class="container my-5">
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card p-3 mb-4">
+            <h5>Add Structural Job Vector</h5>
+            <form id="jobForm">
+              <div class="mb-2">
+                <input
+                  type="text"
+                  id="jobTitle"
+                  class="form-control"
+                  placeholder="Job Title"
+                  required
+                />
+              </div>
+              <div class="mb-2">
+                <input
+                  type="text"
+                  id="compName"
+                  class="form-control"
+                  placeholder="Company Name"
+                  required
+                />
+              </div>
+              <div class="mb-2">
+                <input
+                  type="text"
+                  id="reqSkills"
+                  class="form-control"
+                  placeholder="Skills (comma separated)"
+                  required
+                />
+              </div>
+              <div class="mb-2">
+                <textarea
+                  id="jobDesc"
+                  class="form-control"
+                  rows="4"
+                  placeholder="Job Description Text Block"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">
+                Inject Profile
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="card p-3">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h5>Active Operational Registry Paths</h5>
+              <input
+                type="text"
+                id="searchJob"
+                class="form-control w-50"
+                placeholder="Filter jobs by title/skills..."
+              />
+            </div>
+            <div id="jobList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
